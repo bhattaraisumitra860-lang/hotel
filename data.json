@@ -402,6 +402,468 @@
       "visible": true,
       "featured": false,
       "dietary_type": ""
+    },
+    {
+      "id": "dish-fc3fa505",
+      "name": "Sadha Khana",
+      "category": "Veg Khana",
+      "description": "A wholesome traditional Nepali meal with steamed rice, lentil soup, seasonal vegetables, and pickles.",
+      "price": "250",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-9fd4faf2",
+      "name": "Simple Meal with Milk",
+      "category": "Veg Khana",
+      "description": "A comforting traditional Nepali meal served with steamed rice, lentil soup, seasonal vegetables, pickles, and fresh milk.",
+      "price": "300",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-0ec11cb6",
+      "name": "Paneer Meal",
+      "category": "Veg Khana",
+      "description": "A delicious Nepali-style meal with steamed rice, lentil soup, seasonal vegetables, paneer curry, and pickles.",
+      "price": "450",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-7aa6c4b6",
+      "name": "Local Chicken Khana Set",
+      "category": "Local Chicken",
+      "description": "Traditional Nepali meal with local chicken curry, rice, dal, vegetables, and pickle.",
+      "price": "450",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-a9a9174f",
+      "name": "Cutnesi",
+      "category": "Local Chicken",
+      "description": "Smoky, spicy chicken pieces mixed with fresh herbs and traditional Nepali spices.",
+      "price": "500",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-52997726",
+      "name": "Chicken Roast",
+      "category": "Local Chicken",
+      "description": "Juicy chicken roasted with aromatic herbs and flavorful spices.",
+      "price": "500",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-7ae9da42",
+      "name": "Chicken Khana Set",
+      "category": "Normal Chicken",
+      "description": "Classic Nepali meal with chicken curry, rice, dal, vegetables, and pickle.",
+      "price": "250",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-6b4378cc",
+      "name": "Chicken Roast",
+      "category": "Normal Chicken",
+      "description": "Tender roasted chicken seasoned with delicious aromatic spices.",
+      "price": "400",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-b204d42e",
+      "name": "Chicken Curry",
+      "category": "Normal Chicken",
+      "description": "Tender chicken cooked in a rich, flavorful traditional curry.",
+      "price": "350",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-c53254f5",
+      "name": "Chicken Tikka",
+      "category": "Normal Chicken",
+      "description": "Tender chicken pieces marinated in spices and grilled to perfection.",
+      "price": "500",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-1ea47d9f",
+      "name": "Sesame Chicken",
+      "category": "Normal Chicken",
+      "description": "Crispy chicken coated with a savory sauce and toasted sesame seeds.",
+      "price": "400",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-6f543f24",
+      "name": "Chilli Chicken",
+      "category": "Normal Chicken",
+      "description": "Crispy chicken tossed with chilli, onion, capsicum, and savory sauce.",
+      "price": "400",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-8cc16dac",
+      "name": "Mutton Khana Set",
+      "category": "Mutton",
+      "description": "Traditional Nepali meal with mutton curry, rice, dal, vegetables, and pickle.",
+      "price": "500",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-7f3521d0",
+      "name": "Cutnesi",
+      "category": "Mutton",
+      "description": "Spiced and smoky mutton pieces, prepared in a traditional Nepali style.",
+      "price": "500",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-df061f58",
+      "name": "Mutton Taas",
+      "category": "Mutton",
+      "description": "Tender mutton pieces marinated with spices and fried until rich and flavorful.",
+      "price": "550",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-06b85452",
+      "name": "Bhutan",
+      "category": "Mutton",
+      "description": "Traditional spicy mutton preparation with a rich, aromatic taste.",
+      "price": "400",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-91f26c5d",
+      "name": "Mutton Sadeko",
+      "category": "Mutton",
+      "description": "Spicy mutton tossed with onions, tomatoes, herbs, and traditional Nepali spices.",
+      "price": "550",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-c96c813a",
+      "name": "Mutton Boil",
+      "category": "Mutton",
+      "description": "Tender boiled mutton seasoned with aromatic spices for a simple, hearty taste.",
+      "price": "500",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-a50496ff",
+      "name": "Bhuja Masu",
+      "category": "Mutton",
+      "description": "Spiced meat served with crunchy roasted bhuja for a classic Nepali snack.",
+      "price": "300",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-293c0130",
+      "name": "Mutton Biryani",
+      "category": "Mutton",
+      "description": "Fragrant basmati rice layered with tender mutton and aromatic spices.",
+      "price": "550",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-266a7a54",
+      "name": "Fish Khana Set",
+      "category": "Fish",
+      "description": "Traditional Nepali meal with fish curry, rice, dal, vegetables, and pickle.",
+      "price": "400",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-df7de40e",
+      "name": "Fish Gravy",
+      "category": "Fish",
+      "description": "Tender fish cooked in a rich and aromatic gravy.",
+      "price": "300",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-b0753977",
+      "name": "Fish Fry",
+      "category": "Fish",
+      "description": "Crispy fried fish marinated with flavorful spices.",
+      "price": "400",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-bf993203",
+      "name": "Rice Fry",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "150",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-c5b0a987",
+      "name": "Potato Fry",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "150",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-24a90eab",
+      "name": "Fried Masala Aalu",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "200",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-aeee80d3",
+      "name": "Roti Tarkari",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "150",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-8cba08be",
+      "name": "Paneer Pakora",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "200",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-316aa829",
+      "name": "Veg Pakora",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "150",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-3fb53723",
+      "name": "Chicken Pakora",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "250",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-693e723a",
+      "name": "Noodle Sadeko",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "100",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-0d4163cb",
+      "name": "Noodle",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "60",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-a79a3bd4",
+      "name": "Chana",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "50",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-674daae9",
+      "name": "Paratha Set",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "100",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-6622d5ee",
+      "name": "Aloo Sadeko",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "150",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-339d0769",
+      "name": "Bhatmas Sadeko",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "150",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-f4ef3fcf",
+      "name": "Aloo Chhoila",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "150",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-f04a2336",
+      "name": "Bhuja/Cheura Masu",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "250",
+      "image": "",
+      "dietary_type": "Non-Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-d7116dbc",
+      "name": "Peanut Sadeko",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "200",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-9991137e",
+      "name": "Papad Fry",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "30",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-22239a18",
+      "name": "Dahi Chiura",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "120",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dish-8c32ef8f",
+      "name": "Puri Tarkari",
+      "category": "Items (Snacks & Sides)",
+      "description": "",
+      "price": "150",
+      "image": "",
+      "dietary_type": "Veg",
+      "visible": true,
+      "featured": false
     }
   ],
   "menu_categories": [
@@ -411,6 +873,30 @@
     },
     {
       "name": "MOMO",
+      "image": ""
+    },
+    {
+      "name": "Veg Khana",
+      "image": ""
+    },
+    {
+      "name": "Local Chicken",
+      "image": ""
+    },
+    {
+      "name": "Normal Chicken",
+      "image": ""
+    },
+    {
+      "name": "Mutton",
+      "image": ""
+    },
+    {
+      "name": "Fish",
+      "image": ""
+    },
+    {
+      "name": "Items (Snacks & Sides)",
       "image": ""
     }
   ]
