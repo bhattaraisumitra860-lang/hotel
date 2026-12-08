@@ -33,6 +33,84 @@ def optimized_image(url):
             return webp_path
     return url
 
+
+# Imported restaurant catalogue. This is intentionally idempotent so existing
+# administrator-created categories and dishes remain untouched on deployment.
+MENU_CATALOG = {
+    'Veg Khana': [
+        ('Sadha Khana', '250', 'A wholesome traditional Nepali meal with steamed rice, lentil soup, seasonal vegetables, and pickles.', 'Veg'),
+        ('Simple Meal with Milk', '300', 'A comforting traditional Nepali meal served with steamed rice, lentil soup, seasonal vegetables, pickles, and fresh milk.', 'Veg'),
+        ('Paneer Meal', '450', 'A delicious Nepali-style meal with steamed rice, lentil soup, seasonal vegetables, paneer curry, and pickles.', 'Veg'),
+    ],
+    'Local Chicken': [
+        ('Local Chicken Khana Set', '450', 'Traditional Nepali meal with local chicken curry, rice, dal, vegetables, and pickle.', 'Non-Veg'),
+        ('Cutnesi', '500', 'Smoky, spicy chicken pieces mixed with fresh herbs and traditional Nepali spices.', 'Non-Veg'),
+        ('Chicken Roast', '500', 'Juicy chicken roasted with aromatic herbs and flavorful spices.', 'Non-Veg'),
+    ],
+    'Normal Chicken': [
+        ('Chicken Khana Set', '250', 'Classic Nepali meal with chicken curry, rice, dal, vegetables, and pickle.', 'Non-Veg'),
+        ('Chicken Roast', '400', 'Tender roasted chicken seasoned with delicious aromatic spices.', 'Non-Veg'),
+        ('Chicken Curry', '350', 'Tender chicken cooked in a rich, flavorful traditional curry.', 'Non-Veg'),
+        ('Chicken Tikka', '500', 'Tender chicken pieces marinated in spices and grilled to perfection.', 'Non-Veg'),
+        ('Sesame Chicken', '400', 'Crispy chicken coated with a savory sauce and toasted sesame seeds.', 'Non-Veg'),
+        ('Chilli Chicken', '400', 'Crispy chicken tossed with chilli, onion, capsicum, and savory sauce.', 'Non-Veg'),
+    ],
+    'Mutton': [
+        ('Mutton Khana Set', '500', 'Traditional Nepali meal with mutton curry, rice, dal, vegetables, and pickle.', 'Non-Veg'),
+        ('Cutnesi', '500', 'Spiced and smoky mutton pieces, prepared in a traditional Nepali style.', 'Non-Veg'),
+        ('Mutton Taas', '550', 'Tender mutton pieces marinated with spices and fried until rich and flavorful.', 'Non-Veg'),
+        ('Bhutan', '400', 'Traditional spicy mutton preparation with a rich, aromatic taste.', 'Non-Veg'),
+        ('Mutton Sadeko', '550', 'Spicy mutton tossed with onions, tomatoes, herbs, and traditional Nepali spices.', 'Non-Veg'),
+        ('Mutton Boil', '500', 'Tender boiled mutton seasoned with aromatic spices for a simple, hearty taste.', 'Non-Veg'),
+        ('Bhuja Masu', '300', 'Spiced meat served with crunchy roasted bhuja for a classic Nepali snack.', 'Non-Veg'),
+        ('Mutton Biryani', '550', 'Fragrant basmati rice layered with tender mutton and aromatic spices.', 'Non-Veg'),
+    ],
+    'Fish': [
+        ('Fish Khana Set', '400', 'Traditional Nepali meal with fish curry, rice, dal, vegetables, and pickle.', 'Non-Veg'),
+        ('Fish Gravy', '300', 'Tender fish cooked in a rich and aromatic gravy.', 'Non-Veg'),
+        ('Fish Fry', '400', 'Crispy fried fish marinated with flavorful spices.', 'Non-Veg'),
+    ],
+    'Items (Snacks & Sides)': [
+        ('Rice Fry', '150', '', 'Veg'), ('Potato Fry', '150', '', 'Veg'), ('Fried Masala Aalu', '200', '', 'Veg'),
+        ('Roti Tarkari', '150', '', 'Veg'), ('Paneer Pakora', '200', '', 'Veg'), ('Veg Pakora', '150', '', 'Veg'),
+        ('Chicken Pakora', '250', '', 'Non-Veg'), ('Noodle Sadeko', '100', '', 'Veg'), ('Noodle', '60', '', 'Veg'),
+        ('Chana', '50', '', 'Veg'), ('Paratha Set', '100', '', 'Veg'), ('Aloo Sadeko', '150', '', 'Veg'),
+        ('Bhatmas Sadeko', '150', '', 'Veg'), ('Aloo Chhoila', '150', '', 'Veg'), ('Bhuja/Cheura Masu', '250', '', 'Non-Veg'),
+        ('Peanut Sadeko', '200', '', 'Veg'), ('Papad Fry', '30', '', 'Veg'), ('Dahi Chiura', '120', '', 'Veg'),
+        ('Puri Tarkari', '150', '', 'Veg'),
+    ],
+}
+
+
+def ensure_menu_catalog(data):
+    """Add the supplied restaurant menu once, without replacing admin data."""
+    settings = data.setdefault('settings', {})
+    if settings.get('menu_catalog_seed_version') == 1:
+        return False
+    changed = False
+    category_names = {item.get('name', '').strip().lower() for item in data.get('menu_categories', [])}
+    dish_keys = {(item.get('category', '').strip().lower(), item.get('name', '').strip().lower()) for item in data.get('dishes', [])}
+    for category, dishes in MENU_CATALOG.items():
+        if category.lower() not in category_names:
+            data['menu_categories'].append({'name': category, 'image': ''})
+            category_names.add(category.lower())
+            changed = True
+        for name, price, description, dietary_type in dishes:
+            key = (category.lower(), name.lower())
+            if key in dish_keys:
+                continue
+            stable_id = uuid.uuid5(uuid.NAMESPACE_URL, f'hotel77-menu/{category}/{name}').hex[:12]
+            data['dishes'].append({
+                'id': f'dish-{stable_id}', 'name': name, 'category': category,
+                'description': description, 'price': price, 'image': '',
+                'dietary_type': dietary_type, 'visible': True, 'featured': False,
+            })
+            dish_keys.add(key)
+            changed = True
+    settings['menu_catalog_seed_version'] = 1
+    changed = True
+    return changed
+
 # ==================== DATA LAYER ====================
 def get_data():
     data = load_state(get_default_data)
@@ -66,6 +144,8 @@ def get_data():
     for image in data['gallery']:
         image.setdefault('visible', True)
         image.setdefault('featured', False)
+    if ensure_menu_catalog(data):
+        save_state(data)
     return data
 
 def save_data(data):

@@ -39,7 +39,8 @@
     ],
     "homepage_gallery_ids": null,
     "homepage_room_ids": null,
-    "homepage_gallery_layout": "masonry"
+    "homepage_gallery_layout": "masonry",
+    "menu_catalog_seed_version": 1
   },
   "rooms": [
     {
