@@ -19,7 +19,7 @@
       </div>
       <div class="grid grid-cols-2 gap-2 p-2 bg-slate-50">
         <a href="/admin/menu?category={{ category.name|urlencode }}" class="rounded-lg bg-slate-950 px-2 py-2 text-center text-[11px] font-bold text-white hover:bg-slate-800">Open dishes</a>
-        <a href="{{ url_for('admin_edit_menu_category', category_name=category.name) }}" class="rounded-lg border border-slate-300 bg-white px-2 py-2 text-center text-[11px] font-bold text-slate-800 hover:border-amber-500 hover:bg-amber-50">Edit category</a>
+        <a href="{{ url_for('admin_edit_menu_category', name=category.name) }}" class="rounded-lg border border-slate-300 bg-white px-2 py-2 text-center text-[11px] font-bold text-slate-800 hover:border-amber-500 hover:bg-amber-50">Edit category</a>
       </div>
     </div>
   {% else %}

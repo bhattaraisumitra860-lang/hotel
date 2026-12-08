@@ -476,10 +476,11 @@ def admin_add_menu_category():
         save_data(data)
     return redirect(url_for('admin_menu', category=category))
 
-@app.route('/admin/menu/categories/edit/<path:category_name>', methods=['GET', 'POST'])
+@app.route('/admin/menu/categories/edit', methods=['GET', 'POST'])
 @login_required
-def admin_edit_menu_category(category_name):
+def admin_edit_menu_category():
     data = get_data()
+    category_name = request.args.get('name', '') if request.method == 'GET' else request.form.get('original_name', '')
     category = next((item for item in data['menu_categories'] if item['name'] == category_name), None)
     if not category:
         return redirect(url_for('admin_menu'))
