@@ -407,7 +407,7 @@
     {
       "id": "dish-fc3fa505",
       "name": "Sadha Khana",
-      "category": "Veg Khana",
+      "category": "Veg Khana Test",
       "description": "A wholesome traditional Nepali meal with steamed rice, lentil soup, seasonal vegetables, and pickles.",
       "price": "250",
       "image": "",
@@ -418,7 +418,7 @@
     {
       "id": "dish-9fd4faf2",
       "name": "Simple Meal with Milk",
-      "category": "Veg Khana",
+      "category": "Veg Khana Test",
       "description": "A comforting traditional Nepali meal served with steamed rice, lentil soup, seasonal vegetables, pickles, and fresh milk.",
       "price": "300",
       "image": "",
@@ -429,7 +429,7 @@
     {
       "id": "dish-0ec11cb6",
       "name": "Paneer Meal",
-      "category": "Veg Khana",
+      "category": "Veg Khana Test",
       "description": "A delicious Nepali-style meal with steamed rice, lentil soup, seasonal vegetables, paneer curry, and pickles.",
       "price": "450",
       "image": "",
@@ -877,8 +877,8 @@
       "image": ""
     },
     {
-      "name": "Veg Khana",
-      "image": ""
+      "name": "Veg Khana Test",
+      "image": "https://example.com/test.jpg"
     },
     {
       "name": "Local Chicken",
